@@ -1,1 +1,2 @@
 learning git 
+git add prepares your changes in a staging area, and git commit permanently saves those staged changes as a snapshot in your project's history.
